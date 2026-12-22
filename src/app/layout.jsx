@@ -1,4 +1,6 @@
 import "./globals.css";
+import Navbar from "@/components/navbar";
+import NextThemeProvider from "@/providers/next-theme-provider";
 
 export const metadata = {
   title: "Next JS server actions",
@@ -7,9 +9,14 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="antialiased">
-      <body className="max-w-7xl mx-auto my-12">
-        <main>{children}</main>
+    <html lang="en" className="antialiased" suppressHydrationWarning>
+      <body>
+        <NextThemeProvider>
+          <header>
+            <Navbar></Navbar>
+          </header>
+          <main className="max-w-7xl mx-auto my-12">{children}</main>
+        </NextThemeProvider>
       </body>
     </html>
   );
