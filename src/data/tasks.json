@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Complete React Fundamentals",
+    "description": "Learn JSX, components, props, state, and event handling.",
+    "priority": "High",
+    "status": "Pending",
+    "category": "Learning",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Build a Todo Application",
+    "description": "Create a task management application using React and Tailwind CSS.",
+    "priority": "High",
+    "status": "In Progress",
+    "category": "Development",
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Practice JavaScript ES6",
+    "description": "Practice map, filter, reduce, destructuring, spread operators, and promises.",
+    "priority": "Medium",
+    "status": "Pending",
+    "category": "Practice",
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "Learn MongoDB Aggregation",
+    "description": "Understand aggregation pipelines, match, group, sort, and lookup stages.",
+    "priority": "Medium",
+    "status": "Completed",
+    "category": "Backend",
+    "completed": true
+  },
+  {
+    "id": 5,
+    "title": "Update GitHub Portfolio",
+    "description": "Improve project documentation and add new projects to GitHub.",
+    "priority": "Low",
+    "status": "In Progress",
+    "category": "Career",
+    "completed": false
+  }
+]
