@@ -3,6 +3,8 @@
 import { CirclePlus } from '@gravity-ui/icons';
 import {
   Button,
+  FieldError,
+  Form,
   Input,
   Label,
   ListBox,
@@ -35,21 +37,45 @@ export const ProductForm = ({ createProductAction }) => {
             </Modal.Header>
             <Modal.Body className="p-6">
               <Surface variant="default">
-                <form
+                <Form
                   className="flex flex-col gap-4"
                   id="product-form"
                   action={createProductAction}
                 >
                   {/* ================ title ============ */}
 
-                  <TextField className="w-full" name="title" type="text" variant="secondary">
+                  <TextField
+                    isRequired
+                    className="w-full"
+                    name="title"
+                    type="text"
+                    variant="secondary"
+                    minLength={5}
+                    maxLength={18}
+                    validate={(value) => {
+                      if (value.length < 6) {
+                        return 'Title must be at least 6 characters';
+                      }
+                      if (value.length > 18) {
+                        return 'Title must not be more than 18 characters';
+                      }
+                      return null;
+                    }}
+                  >
                     <Label>Title</Label>
                     <Input placeholder="Enter title" />
+                    <FieldError></FieldError>
                   </TextField>
 
                   {/* ================ description ============ */}
 
-                  <TextField className="w-full" name="description" type="text" variant="secondary">
+                  <TextField
+                    isRequired
+                    className="w-full"
+                    name="description"
+                    type="text"
+                    variant="secondary"
+                  >
                     <Label>Description</Label>
                     <Input placeholder="Enter description" />
                   </TextField>
@@ -57,6 +83,7 @@ export const ProductForm = ({ createProductAction }) => {
                   {/* ================ category ============ */}
 
                   <Select
+                    isRequired
                     className="w-full"
                     name="category"
                     placeholder="Select one"
@@ -83,6 +110,7 @@ export const ProductForm = ({ createProductAction }) => {
 
                   {/* ================ stock ============ */}
                   <Select
+                    isRequired
                     className="w-full"
                     name="stock"
                     placeholder="Select one"
@@ -114,7 +142,7 @@ export const ProductForm = ({ createProductAction }) => {
                       Create Product
                     </Button>
                   </Modal.Footer>
-                </form>
+                </Form>
               </Surface>
             </Modal.Body>
           </Modal.Dialog>
