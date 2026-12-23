@@ -4,35 +4,31 @@
     "title": "Mechanical Gaming Keyboard",
     "description": "RGB backlit mechanical keyboard with tactile switches and detachable USB-C cable.",
     "price": 75.99,
-    "stock": 18,
-    "category": "Accessories",
-    "inStock": true
+    "stock": "yes",
+    "category": "Accessories"
   },
   {
     "id": 2,
     "title": "27-Inch 4K IPS Monitor",
     "description": "Ultra HD display with 99% sRGB color accuracy, thin bezels, and adjustable stand.",
     "price": 329.0,
-    "stock": 7,
-    "category": "Monitors",
-    "inStock": true
+    "stock": "yes",
+    "category": "Monitors"
   },
   {
     "id": 3,
     "title": "Wireless Ergonomic Mouse",
     "description": "Rechargeable silent wireless mouse with customizable DPI and ergonomic grip.",
     "price": 39.5,
-    "stock": 0,
-    "category": "Accessories",
-    "inStock": false
+    "stock": "yes",
+    "category": "Accessories"
   },
   {
     "id": 4,
     "title": "USB-C Multiport Hub",
     "description": "7-in-1 aluminum adapter featuring 4K HDMI, USB 3.0 ports, SD card reader, and PD charging.",
     "price": 45.0,
-    "stock": 25,
-    "category": "Electronics",
-    "inStock": true
+    "stock": "yes",
+    "category": "Electronics"
   }
 ]

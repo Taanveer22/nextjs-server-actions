@@ -1,5 +1,6 @@
 'use server';
 
+import { postProduct } from '@/lib/products';
 import { postTask } from '@/lib/tasks';
 import { revalidatePath } from 'next/cache';
 
@@ -30,5 +31,22 @@ export const createTaskAction = async (formData) => {
 
 //===================== product action
 export const createProductAction = async (formData) => {
-  console.log('product', formData);
+  const title = formData.get('title');
+  const description = formData.get('description');
+  const category = formData.get('category');
+  const stock = formData.get('stock');
+
+  const newProduct = {
+    title,
+    description,
+    category,
+    stock,
+  };
+  console.log('new product', newProduct);
+
+  const res = await postProduct(newProduct);
+  if (res.ok) {
+    revalidatePath('/products');
+  }
+  return res;
 };
