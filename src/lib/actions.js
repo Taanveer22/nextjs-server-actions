@@ -3,6 +3,7 @@
 import { postTask } from '@/lib/tasks';
 import { revalidatePath } from 'next/cache';
 
+// ===================== task action
 export const createTaskAction = async (formData) => {
   const title = formData.get('title');
   const description = formData.get('description');
@@ -25,4 +26,9 @@ export const createTaskAction = async (formData) => {
 
   // const newTask2 = Object.fromEntries(formData.entries());
   // console.log("task2", newTask2);
+};
+
+//===================== product action
+export const createProductAction = async (formData) => {
+  console.log('product', formData);
 };

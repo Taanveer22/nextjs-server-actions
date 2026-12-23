@@ -111,7 +111,7 @@ export const TaskForm = ({ createTaskAction }) => {
                     <Button slot="close" variant="secondary" type="button">
                       Cancel
                     </Button>
-                    <Button form="task-form" type="submit">
+                    <Button slot="close" form="task-form" type="submit">
                       Create Task
                     </Button>
                   </Modal.Footer>

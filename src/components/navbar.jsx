@@ -20,6 +20,9 @@ export const Navbar = () => {
           <li>
             <Link href="/tasks">Tasks</Link>
           </li>
+          <li>
+            <Link href="/products">Products</Link>
+          </li>
         </ul>
         <div className="font-semibold">
           <button onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>
