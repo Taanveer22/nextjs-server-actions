@@ -1,6 +1,6 @@
+import { Navbar } from "@/components/navbar";
 import "./globals.css";
-import Navbar from "@/components/navbar";
-import NextThemeProvider from "@/providers/next-theme-provider";
+import { NextThemeProvider } from "@/providers/next-theme-provider";
 
 export const metadata = {
   title: "Next JS server actions",

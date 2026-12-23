@@ -3,7 +3,7 @@ import { useTheme } from "@teispace/next-themes";
 import { LogoAcrobat } from "@gravity-ui/icons";
 import Link from "next/link";
 
-const Navbar = () => {
+export const Navbar = () => {
   const { theme, setTheme } = useTheme();
 
   return (
@@ -30,5 +30,3 @@ const Navbar = () => {
     </nav>
   );
 };
-
-export default Navbar;

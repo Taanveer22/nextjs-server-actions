@@ -1,7 +1,7 @@
 import { CircleDollar } from "@gravity-ui/icons";
 import { Card, Link } from "@heroui/react";
 
-const TaskCard = ({ task }) => {
+export const TaskCard = ({ task }) => {
   const { title, description } = task;
   return (
     <div>
@@ -31,5 +31,3 @@ const TaskCard = ({ task }) => {
     </div>
   );
 };
-
-export default TaskCard;
