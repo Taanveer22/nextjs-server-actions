@@ -1,16 +1,13 @@
-import { CircleDollar } from "@gravity-ui/icons";
-import { Card, Link } from "@heroui/react";
+import { CircleDollar } from '@gravity-ui/icons';
+import { Card, Link } from '@heroui/react';
 
 export const TaskCard = ({ task }) => {
   const { title, description } = task;
+
   return (
     <div>
       <Card className="w-full sm:w-100">
-        <CircleDollar
-          aria-label="Dollar sign icon"
-          className="text-primary size-6"
-          role="img"
-        />
+        <CircleDollar aria-label="Dollar sign icon" className="text-primary size-6" role="img" />
         <Card.Header>
           <Card.Title>{title}</Card.Title>
           <Card.Description>{description}</Card.Description>

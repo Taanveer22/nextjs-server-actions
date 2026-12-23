@@ -1,9 +1,8 @@
-"use client";
+'use client';
 
-import { CirclePlus } from "@gravity-ui/icons";
+import { CirclePlus } from '@gravity-ui/icons';
 import {
   Button,
-  Form,
   Input,
   Label,
   ListBox,
@@ -12,7 +11,7 @@ import {
   TextField,
   Select,
   useOverlayState,
-} from "@heroui/react";
+} from '@heroui/react';
 
 export const TaskForm = ({ createTaskAction }) => {
   const state = useOverlayState();
@@ -30,37 +29,23 @@ export const TaskForm = ({ createTaskAction }) => {
               </Modal.Icon>
               <Modal.Heading>Create Task</Modal.Heading>
               <p className="mt-1.5 text-sm leading-5 text-muted">
-                Fill out the form below and we ll get back to you. The modal
-                adapts automatically when the keyboard appears on mobile.
+                Fill out the form below and we ll get back to you. The modal adapts automatically
+                when the keyboard appears on mobile.
               </p>
             </Modal.Header>
             <Modal.Body className="p-6">
               <Surface variant="default">
-                <Form
-                  className="flex flex-col gap-4"
-                  id="task-form"
-                  action={createTaskAction}
-                >
+                <form className="flex flex-col gap-4" id="task-form" action={createTaskAction}>
                   {/* ================ title ============ */}
 
-                  <TextField
-                    className="w-full"
-                    name="title"
-                    type="text"
-                    variant="secondary"
-                  >
+                  <TextField className="w-full" name="title" type="text" variant="secondary">
                     <Label>Title</Label>
                     <Input placeholder="Enter title" />
                   </TextField>
 
                   {/* ================ description ============ */}
 
-                  <TextField
-                    className="w-full"
-                    name="description"
-                    type="text"
-                    variant="secondary"
-                  >
+                  <TextField className="w-full" name="description" type="text" variant="secondary">
                     <Label>Description</Label>
                     <Input placeholder="Enter description" />
                   </TextField>
@@ -123,14 +108,14 @@ export const TaskForm = ({ createTaskAction }) => {
                     </Select.Popover>
                   </Select>
                   <Modal.Footer>
-                    <Button slot="close" variant="secondary">
+                    <Button slot="close" variant="secondary" type="button">
                       Cancel
                     </Button>
                     <Button form="task-form" type="submit">
                       Create Task
                     </Button>
                   </Modal.Footer>
-                </Form>
+                </form>
               </Surface>
             </Modal.Body>
           </Modal.Dialog>

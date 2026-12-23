@@ -1,7 +1,7 @@
-"use client";
-import { useTheme } from "@teispace/next-themes";
-import { LogoAcrobat } from "@gravity-ui/icons";
-import Link from "next/link";
+'use client';
+import { useTheme } from '@teispace/next-themes';
+import { LogoAcrobat } from '@gravity-ui/icons';
+import Link from 'next/link';
 
 export const Navbar = () => {
   const { theme, setTheme } = useTheme();
@@ -15,14 +15,14 @@ export const Navbar = () => {
         </div>
         <ul className="flex items-center gap-4">
           <li>
-            <Link href="/tasks">Tasks</Link>
+            <Link href="/">Home</Link>
           </li>
           <li>
-            <Link href="#">Pricing</Link>
+            <Link href="/tasks">Tasks</Link>
           </li>
         </ul>
         <div className="font-semibold">
-          <button onClick={() => setTheme(theme === "dark" ? "light" : "dark")}>
+          <button onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>
             Toggle Theme
           </button>
         </div>

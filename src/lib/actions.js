@@ -1,11 +1,28 @@
-"use server";
+'use server';
+
+import { postTask } from '@/lib/tasks';
+import { revalidatePath } from 'next/cache';
 
 export const createTaskAction = async (formData) => {
-  const title = formData.get("title");
-  const description = formData.get("description");
-  const priority = formData.get("priority");
-  const status = formData.get("status");
-  console.log("1st data", title, description, priority, status);
+  const title = formData.get('title');
+  const description = formData.get('description');
+  const priority = formData.get('priority');
+  const status = formData.get('status');
 
-  console.log("2nd data", formData);
+  const newTask = {
+    title,
+    description,
+    priority,
+    status,
+  };
+  console.log('task', newTask);
+
+  const res = await postTask(newTask);
+  if (res.ok) {
+    revalidatePath('/tasks');
+  }
+  return res;
+
+  // const newTask2 = Object.fromEntries(formData.entries());
+  // console.log("task2", newTask2);
 };

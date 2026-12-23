@@ -1,15 +1,13 @@
-"use client";
+'use client';
 
-import { Ellipsis, Envelope, Gear, Globe } from "@gravity-ui/icons";
-import { Button } from "@heroui/react";
+import { Ellipsis, Envelope, Gear, Globe } from '@gravity-ui/icons';
+import { Button } from '@heroui/react';
 
 export default function Home() {
   return (
     <div>
-      <h1 className="text-3xl font-semibold text-cnter my-6">
-        Welcome from Hero Ui
-      </h1>
-      <Button onPress={() => console.log("btn pressed")}>Click me</Button>
+      <h1 className="text-3xl font-semibold text-cnter my-6">Welcome from Hero Ui</h1>
+      <Button onPress={() => console.log('btn pressed')}>Click me</Button>
       <div className="my-6 flex gap-6">
         <Button variant="primary">Primary</Button>
         <Button variant="secondary">Secondary</Button>
